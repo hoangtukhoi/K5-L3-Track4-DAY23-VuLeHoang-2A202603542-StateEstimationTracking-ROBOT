@@ -1,0 +1,17 @@
+time,command,solution_sha,outcome
+2026-12-09T18:45:51+07:00,check,aee7e4ad5383,error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: character maps to <undefined>
+2026-12-09T18:46:03+07:00,predict A,aee7e4ad5383,ok
+2026-12-09T18:47:15+07:00,A,aee7e4ad5383,ok; lần 1; chọn q 2.4 · r 0.015
+2026-12-09T18:47:28+07:00,predict B,aee7e4ad5383,ok
+2026-12-09T18:49:38+07:00,B,aee7e4ad5383,ok; lần 1; chọn + ReID + CMC
+2026-12-09T18:49:48+07:00,predict C,aee7e4ad5383,ok
+2026-12-09T18:50:49+07:00,C,aee7e4ad5383,ok; lần 1; chọn n_init 1 · max_age 30
+2026-12-09T18:51:00+07:00,diagnose tuning,aee7e4ad5383,ok; cấu hình C
+2026-12-09T18:51:08+07:00,view tuning0,aee7e4ad5383,ok
+2026-12-09T18:51:18+07:00,predict D,aee7e4ad5383,ok
+2026-12-09T18:51:50+07:00,D,aee7e4ad5383,ok; tuning; reid-100
+2026-12-09T18:52:24+07:00,D,aee7e4ad5383,ok; tuning; reid-300
+2026-12-09T18:53:01+07:00,D,aee7e4ad5383,ok; tuning; reid-600
+2026-12-09T18:53:41+07:00,D --final,aee7e4ad5383,ok; reid-600
+2026-12-09T18:54:02+07:00,diagnose tuning,aee7e4ad5383,ok; cấu hình D reid-600
+2026-12-09T18:54:06+07:00,view tuning0,aee7e4ad5383,ok
